@@ -1,0 +1,10 @@
+/.venv/
+/node_modules/
+/apps/web/node_modules/
+.next/
+/apps/web/.next/
+.moltbook_state.json
+.env
+/apps/api/.env
+*.pyc
+.DS_Store
